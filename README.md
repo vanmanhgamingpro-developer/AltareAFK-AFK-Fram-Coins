@@ -1,0 +1,1 @@
+# AltareAFK-AFK-Fram-Coins
